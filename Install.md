@@ -1,4 +1,9 @@
 <!-- # Ndoejs Install -->
+[Release Working Group](https://github.com/nodejs/Release)
+
+[Installing Node.js via package manager](https://nodejs.org/en/download/package-manager)
+
+[CDN Release](https://nodejs.org/download/release/)
 # Nodejs
 > **Tips:** If you are using a 64-bit machine, you should download the x64 version. If you are using a 32-bit machine, you should download the x86 version.
 ## Linux
