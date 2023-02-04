@@ -20,12 +20,7 @@
 
 # Nvm
 ## Linux
-> **Note:** NVM is not supported on Windows or Mac. If you use Windows or Mac, you can skip this section.
 **Installed by package manager**
 ```bash
 sudo bash < <(curl -s https://raw.githubusercontent.com/creationix/nvm/master/install.sh)
-```
-can check the version
-```bash
-nvm --version
 ```
