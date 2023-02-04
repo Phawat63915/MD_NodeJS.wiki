@@ -1,4 +1,5 @@
 <!-- # Ndoejs Install -->
+# Nodejs
 > **Tips:** If you are using a 64-bit machine, you should download the x64 version. If you are using a 32-bit machine, you should download the x86 version.
 ## Linux
 **Installed by package manager** [Distributions](https://github.com/nodesource/distributions/blob/master/README.md).
@@ -16,3 +17,15 @@
 **Installed for Mac, at** [Node.js®](https://nodejs.org/en/download/).
 - Mac Installer (.pkg) 64-bit, 32-bit
 - Mac Binary (.tar.gz) 64-bit,  32-bit
+
+# Nvm
+## Linux
+> **Note:** NVM is not supported on Windows or Mac. If you use Windows or Mac, you can skip this section.
+**Installed by package manager**
+```bash
+sudo bash < <(curl -s https://raw.githubusercontent.com/creationix/nvm/master/install.sh)
+```
+can check the version
+```bash
+nvm --version
+```
